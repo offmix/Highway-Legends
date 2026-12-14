@@ -1,3 +1,4 @@
+こっちはもう終了かな
 ![ロゴ](./image/HighwayLegendslogo.svg)
 # Highway Legends
 ## Highway Legendsとは
